@@ -65,12 +65,6 @@ public class OrderDelivery : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.R))
-        {
-            RestartOrder("Fresh order started.");
-            return;
-        }
-
         if (!orderComplete && !timeUp)
         {
             UpdateTimer();
@@ -421,9 +415,6 @@ public class OrderDelivery : MonoBehaviour
             "RESTART",
             11
         );
-
-        quickRestartButton.onClick.RemoveAllListeners();
-        quickRestartButton.onClick.AddListener(RestartFromButton);
     }
 
     private void BuildResultPanel()
@@ -468,9 +459,6 @@ public class OrderDelivery : MonoBehaviour
             "RESTART",
             15
         );
-
-        resultRestartButton.onClick.RemoveAllListeners();
-        resultRestartButton.onClick.AddListener(RestartFromButton);
 
         resultPanel.SetActive(false);
     }
@@ -808,11 +796,6 @@ public class OrderDelivery : MonoBehaviour
         }
 
         UpdateAllUI();
-    }
-
-    private void RestartFromButton()
-    {
-        RestartOrder("Fresh order started.");
     }
 
     private void HideAllResultPanels()

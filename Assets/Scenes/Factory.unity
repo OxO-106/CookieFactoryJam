@@ -17026,6 +17026,7 @@ GameObject:
   - component: {fileID: 2113295814}
   - component: {fileID: 2113295816}
   - component: {fileID: 2113295815}
+  - component: {fileID: 2113295817}
   m_Layer: 0
   m_Name: counterAll
   m_TagString: Untagged
@@ -17075,7 +17076,7 @@ MonoBehaviour:
   resultBodyText: {fileID: 0}
   quickRestartButton: {fileID: 0}
   resultRestartButton: {fileID: 0}
-  messageDuration: 2.5
+  messageDuration: 5
 --- !u!65 &2113295816
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -17097,6 +17098,18 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 9, y: 2.5, z: 1.5}
   m_Center: {x: -1, y: 0, z: 0}
+--- !u!114 &2113295817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2113295813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a108635c718a240b19fa0469bb845809, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RestartButtonConnector
 --- !u!1001 &2123219465
 PrefabInstance:
   m_ObjectHideFlags: 0
